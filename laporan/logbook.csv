@@ -1,0 +1,3 @@
+tanggal,kegiatan,yang dikerjakan,hasil,umpan balik mitra,rencana perbaikan
+13-12-2026,P1-P4: Praproses Dasar,"Analisis histogram, pemisahan kanal RGB/HSV, dan implementasi CLAHE pada kanal V.",Kanal R & G kontras tertinggi. CLAHE terbukti atasi bayangan.,Sistem membantu melihat area bercak.,Lanjut ke deteksi tepi (P5).
+13-12-2026,P7: Segmentasi & Evaluasi,"Perhitungan manual Otsu, komparasi metode ambang batas, dan evaluasi IoU segmentasi.",Otsu T=100 varians maksimum. Akurasi segmentasi > 90%.,Perlu penyesuaian untuk bercak sangat kecil.,Gunakan Watershed untuk bercak menempel (P10).
