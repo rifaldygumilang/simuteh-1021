@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.keras
+*.joblib
+.DS_Store
+Thumbs.db
